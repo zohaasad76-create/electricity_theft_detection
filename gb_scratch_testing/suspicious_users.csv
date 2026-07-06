@@ -1,0 +1,20 @@
+window_id,window_start,window_end,actual_label,predicted,theft_prob_%,result,prediction_meaning,risk_level
+176,2007-06-10,2007-06-16,1,1,98.81,✓ Correct,Electricity Theft Detected,Critical Risk
+248,2007-08-21,2007-08-27,1,1,98.39,✓ Correct,Electricity Theft Detected,Critical Risk
+414,2008-02-03,2008-02-09,1,1,98.52,✓ Correct,Electricity Theft Detected,Critical Risk
+423,2008-02-12,2008-02-18,1,1,92.05,✓ Correct,Electricity Theft Detected,Critical Risk
+440,2008-02-29,2008-03-06,1,1,98.67,✓ Correct,Electricity Theft Detected,Critical Risk
+796,2009-02-19,2009-02-25,1,1,78.24,✓ Correct,Electricity Theft Detected,High Risk
+829,2009-03-24,2009-03-30,1,1,86.46,✓ Correct,Electricity Theft Detected,Critical Risk
+902,2009-06-05,2009-06-11,1,1,98.92,✓ Correct,Electricity Theft Detected,Critical Risk
+1010,2009-09-21,2009-09-27,1,1,99.27,✓ Correct,Electricity Theft Detected,Critical Risk
+1087,2009-12-07,2009-12-13,1,1,96.57,✓ Correct,Electricity Theft Detected,Critical Risk
+1095,2009-12-15,2009-12-21,0,1,72.59,✗ Wrong,Electricity Theft Detected,High Risk
+1129,2010-01-18,2010-01-24,1,1,96.73,✓ Correct,Electricity Theft Detected,Critical Risk
+1154,2010-02-12,2010-02-18,1,1,98.81,✓ Correct,Electricity Theft Detected,Critical Risk
+1177,2010-03-07,2010-03-13,1,1,61.83,✓ Correct,Electricity Theft Detected,High Risk
+1240,2010-05-09,2010-05-15,1,1,97.8,✓ Correct,Electricity Theft Detected,Critical Risk
+1242,2010-05-11,2010-05-17,1,1,98.26,✓ Correct,Electricity Theft Detected,Critical Risk
+1307,2010-07-15,2010-07-21,1,1,68.48,✓ Correct,Electricity Theft Detected,High Risk
+1353,2010-08-30,2010-09-05,1,1,95.79,✓ Correct,Electricity Theft Detected,Critical Risk
+1357,2010-09-03,2010-09-09,1,1,98.85,✓ Correct,Electricity Theft Detected,Critical Risk

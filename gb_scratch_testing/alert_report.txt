@@ -1,0 +1,25 @@
+==================================================
+  Gradient Boosting ELECTRICITY THEFT ALERT REPORT
+  Generated : 2026-05-18 14:29:34
+==================================================
+
+SUMMARY
+----------------------------------------
+  Total windows tested    : 288
+  Theft cases (actual)    : 21
+  Normal cases (actual)   : 267
+
+DETECTION RESULTS
+----------------------------------------
+  Correctly caught theft  : 18  (True Positives)
+  Missed theft cases      : 3  (False Negatives)
+  False alarms raised     : 1  (False Positives)
+  Correctly cleared       : 266  (True Negatives)
+
+RISK BREAKDOWN
+----------------------------------------
+  Critical Risk (>80%)    : 15
+  High Risk    (60-80%)   : 4
+  Medium Risk  (<60%)     : 0
+
+==================================================
